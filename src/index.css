@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-richfield-green: #006837;
+  --color-richfield-light: #e8f5e9;
+  --color-warm-gray: #f5f5f5;
+  --color-soft-white: #fafafa;
+}
